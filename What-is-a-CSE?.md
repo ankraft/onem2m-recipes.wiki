@@ -8,6 +8,9 @@ A CSE, short for *Common Services Entity*, is a software component in a oneM2M-b
 
 As mentioned before a CSE usually contains a subset of all the available functions. This depends on the implementation and the deployment in a oneM2M infrastructure. 
 
+[[/images/oneM2M Deployment Infrastructure Example.png|]]
+
+
 CSE's come as three different types:
 
 - **Infrastructure CSE**, or *IN-CSE*: oneM2M defines the deployment as a tree of CSE's. At the root of this tree there is always an *Infrastructure CSE*, which may have some special rights and obligations, such as managing IoT devices (called *nodes*) and other CSE's in the tree.  
